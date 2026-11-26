@@ -1,50 +1,82 @@
-> 🌐 **Language / Język:** **English** | [Polski](README.pl.md)
+> 🌐 **Język / Language:** **Polski** | [English](README.en.md)
 
 # f-16-sim
 
-Hardware, interface, and wiring documentation repository for the **F-16C Block 50/52 Flight Simulator (`AF 03-0056`)**, maintained as an [Obsidian](https://obsidian.md/) vault using **Markdown**, **Excalidraw**, and **Mermaid**.
+Repozytorium dokumentacji sprzętowej, interfejsów oraz okablowania dla symulatora lotu **F-16C Block 50/52 (`AF 03-0056`)**, prowadzone jako vault [Obsidian](https://obsidian.md/) z wykorzystaniem **Markdown**, **Excalidraw** oraz **Mermaid**.
 
-## Repository Structure
+## Struktura repozytorium
 
 ```text
 .
-├── F-16C Block 50-52 Cockpit.md              # Master module index + overview & per-zone wireable Mermaid diagrams
+├── F-16C Block 50-52 Kokpit.md               # Główny spis modułów (PL) + diagramy Mermaid (przegląd i strefy)
+├── F-16C Block 50-52 Cockpit.md              # Główny spis modułów (EN) + diagramy Mermaid
 ├── Excalidraw/
-│   ├── F-16C Block 50-52 Cockpit.excalidraw.md   # Interactive cockpit overview (Ctrl+Click any module to drill down)
-│   └── Modules/                                  # 43 per-module Excalidraw drawings with individual wireable interfaces
-├── photos/                                   # Reference photos of the physical cockpit, panels, wiring, and checklists
-├── .gitignore                                # Ignores local Obsidian workspace/plugins/themes and OS/editor clutter
-└── README.md
+│   ├── F-16C Block 50-52 Cockpit.excalidraw.md   # Interaktywny przegląd kokpitu (Ctrl+Click otwiera dany moduł)
+│   └── Modules/                                  # 43 osobne schematy modułów z indywidualnymi blokami interfejsów
+├── photos/                                   # Zdjęcia referencyjne fizycznego kokpitu, paneli, okablowania i checklist
+├── .gitignore                                # Ignoruje lokalne wtyczki/motywy/workspace Obsidiana oraz pliki tymczasowe
+├── README.md                                 # Dokumentacja projektu (Polski — domyślna)
+└── README.en.md                              # Dokumentacja projektu (English)
 ```
 
-## Setup (Obsidian)
+> **Uwaga:** Rysunki w katalogu `Excalidraw/` są wspólne dla wersji polskiej i angielskiej (jedno źródło prawdy), dzięki czemu zmiany w schematach okablowania nie rozjeżdżają się między wersjami językowymi.
 
-1. Clone this repository and open the folder as a vault in [Obsidian](https://obsidian.md/).
-2. Enable Community Plugins (`Settings → Community plugins → Turn on community plugins`).
-3. Install the following plugins from the Community Plugins browser:
+---
+
+## Konfiguracja środowiska (Obsidian)
+
+1. Sklonuj repozytorium i otwórz ten katalog jako **vault** w [Obsidian](https://obsidian.md/).
+2. Włącz wtyczki społeczności (`Ustawienia → Wtyczki społeczności → Włącz wtyczki społeczności`).
+3. Zainstaluj następujące wtyczki:
    - **Excalidraw** (`obsidian-excalidraw-plugin`)
    - **Excalidraw Extras** (`excalidraw-extras`)
-   - **Git** (`obsidian-git`) *(optional, for syncing commits directly from Obsidian)*
+   - **Git** (`obsidian-git`) *(opcjonalnie — do synchronizacji bezpośrednio z Obsidiana)*
 
-> Local plugin binaries (`.obsidian/plugins/`), themes, and UI state (`.obsidian/workspace.json`) are ignored via `.gitignore` to keep git history clean and avoid merge conflicts.
+> Katalog `.obsidian/plugins/`, motywy oraz stan otwartych kart (`.obsidian/workspace.json`) są ignorowane w `.gitignore`, aby historia Git była czysta i nie powodowała konfliktów podczas pracy zespołowej.
 
-## Working with the Diagrams
+### Zalecana konfiguracja wtyczki `Git` (`obsidian-git`) dla zespołu
+1. Upewnij się, że masz ustawioną tożsamość Git oraz zapamiętane uwierzytelnianie (SSH lub HTTPS + `gh auth setup-git` / credential helper):
+   ```bash
+   git config --global user.name "Imię Nazwisko"
+   git config --global user.email "email@domena.pl"
+   ```
+2. W **Ustawienia → Git** ustaw:
+   - **Auto pull on boot:** `Włączone` *(pobiera najnowsze zmiany po uruchomieniu Obsidiana)*
+   - **Auto pull interval:** `5–10 min` *(opcjonalnie)*
+   - **Auto commit-and-sync interval:** `0` *(wyłączone — przy pracy zespołowej lepiej commitować ręcznie z czytelnym opisem niż generować automatyczne `vault backup`)*
+   - **Pull before push:** `Włączone`
+   - **Changed files count in status bar:** `Włączone`
+3. *Wskazówka:* Starajcie się nie edytować jednocześnie tego samego pliku `.excalidraw.md` w dwie osoby, ponieważ skompresowany JSON Excalidraw trudno scalać linia po linii.
 
-### 1. Cockpit Overview → Per-Module Wiring (Excalidraw)
-- Start with [F-16C Block 50-52 Cockpit.md](F-16C%20Block%2050-52%20Cockpit.md) or open [Excalidraw/F-16C Block 50-52 Cockpit.excalidraw.md](Excalidraw/F-16C%20Block%2050-52%20Cockpit.excalidraw.md) in Excalidraw view.
-- **Ctrl+Click** any module block to jump directly to its per-module drawing in `Excalidraw/Modules/`.
-- Inside each per-module drawing:
-  - Every physical interface (switch, button, rotary, pot, LED, gauge, display, bus/power port) is its own connectable block.
-  - Drop controller / MCU / I/O expander / bus blocks into the dashed workspace on the right and connect arrows directly to individual interfaces.
-  - **Ctrl+Click** the green `Photo:` button to open the matching reference photo in `photos/`, or `← Back to Cockpit Overview` to return.
+---
 
-### 2. Color & Border Conventions
-- **Blue (`DIN`)** — Digital inputs (switches, pushbuttons, hats)
-- **Teal (`ROT`)** — Rotary switches & encoders
-- **Purple (`AIN`)** — Analog inputs (potentiometers, thumbwheels, axes)
-- **Orange (`OUT`)** — Outputs (LEDs, annunciators, gauges, displays, backlighting)
-- **Gray (`BUS/PWR`)** — Connectors, power, USB/Ethernet/video buses
-- **Dashed border** — Partially populated or not-yet-mounted hardware (e.g., CMDS blank plate, ACES II seat bay, Side Stick)
+## Praca ze schematami
 
-### 3. Mermaid Diagrams
-[F-16C Block 50-52 Cockpit.md](F-16C%20Block%2050-52%20Cockpit.md) includes both an overview Mermaid diagram and **8 per-zone Mermaid diagrams** where every individual interface has its own node ID (e.g., `icp_1`, `footwell_1`, `mfs_ctrl_2_1`), ready to wire up with `-->` arrows or import into Excalidraw via **Insert → Mermaid to Excalidraw**.
+### 1. Przegląd kokpitu → okablowanie modułu (Excalidraw)
+- Zacznij od [F-16C Block 50-52 Kokpit.md](F-16C%20Block%2050-52%20Kokpit.md) lub otwórz [Excalidraw/F-16C Block 50-52 Cockpit.excalidraw.md](Excalidraw/F-16C%20Block%2050-52%20Cockpit.excalidraw.md) w widoku Excalidraw.
+- Kliknij **Ctrl+Click** na dowolnym module, aby przejść bezpośrednio do jego szczegółowego schematu w `Excalidraw/Modules/`.
+- Wewnątrz schematu każdego modułu:
+  - Każdy fizyczny interfejs (przełącznik, przycisk, obrotowy przełącznik, potencjometr, dioda LED, wskaźnik, ekran, złącze) jest **osobnym blokiem**, do którego można przypinać przewody/strzałki.
+  - Po prawej stronie znajduje się wydzielona przerywaną ramką przestrzeń robocza na kontrolery (MCU, ekspandery I/O, magistrale CAN/USB/Ethernet).
+  - **Ctrl+Click** na zielonym przycisku `Photo:` otwiera odpowiadające zdjęcie fizycznego panelu z `photos/`, a przycisk `← Back to Cockpit Overview` wraca do przeglądu kokpitu.
+
+### 2. Konwencja kolorów i ramek
+- **Niebieski (`DIN`)** — Wejścia cyfrowe (przełączniki, przyciski, hat-switche)
+- **Morski (`ROT`)** — Przełączniki obrotowe i enkodery
+- **Fioletowy (`AIN`)** — Wejścia analogowe (potencjometry, kółka trymerów, osie)
+- **Pomarańczowy (`OUT`)** — Wyjścia (diody LED, tabliczki ostrzegawcze, zegary/silniki krokowe, ekrany, podświetlenie)
+- **Szary (`BUS/PWR`)** — Złącza, zasilanie, magistrale USB/Ethernet/wideo
+- **Ramka przerywana** — Moduły niepełne lub obecnie niezamontowane (np. zaślepka CMDS, stanowisko fotela ACES II, drążek boczny SSC)
+
+### 3. Diagramy Mermaid
+Plik [F-16C Block 50-52 Kokpit.md](F-16C%20Block%2050-52%20Kokpit.md) zawiera zarówno ogólny diagram Mermaid całego kokpitu, jak i **8 diagramów strefowych**, w których każdy fizyczny interfejs ma własne ID węzła (np. `icp_1`, `footwell_1`, `mfs_ctrl_2_1`) — gotowe do łączenia strzałkami (`-->`) lub zaimportowania do Excalidraw przez **Insert → Mermaid to Excalidraw**.
+
+---
+
+## Kompatybilność z symulatorami (Falcon BMS / DCS World)
+
+Kokpit odpowiada konfiguracji **F-16C Block 50/52 (CCIP)** (pierwotnie zbudowany pod **Falcon BMS**), która jest zgodna z modułem **F-16C Viper w DCS World**:
+- **Wejścia (przełączniki, HOTAS, pedały):** Urządzenia USB HID (przepustnica TQS, pedały) działają w DCS bezpośrednio. Płyty I/O podłączone przez Ethernet/serial (np. PoKeys57E / PSCockpit) można spiąć z DCS poprzez **DCS-BIOS** lub skrypt **`Export.lua`**.
+- **Wyświetlacze (MFD, RWR, DED/PFL, Center Pedestal, HUD):** DCS natywnie eksportuje widoki przez `MonitorSetup.lua`; przyrządy analogowe na ekranie środkowej konsoli można wyświetlić przez **Helios**.
+- **Zegary krokowe i diody (silnik, HYD, EPU, Caution Panel):** Wymagają podmiany źródła telemetrii z Falcon BMS Shared Memory na **DCS-BIOS** / **`Export.lua`**.
+- **Rzeczy do weryfikacji przed migracją na DCS:** montaż drążka bocznego (SSC) i fotela ACES II, sprawdzenie specyfikacji PC w nosie kokpitu (GPU / 32–64 GB RAM / SSD pod DCS) oraz inwentaryzacja istniejących sterowników I/O.
