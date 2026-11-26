@@ -1,0 +1,41 @@
+# Obsidian (ephemeral UI state, cache, trash, and local plugins/themes)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.obsidian/plugins/
+.obsidian/themes/
+.trash/
+
+# Excalidraw / Mermaid temporary & backup files
+*.excalidraw.tmp
+*.excalidraw.bak
+.mermaid-cache/
+
+# Editors & IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+*.tmp
+*.bak
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+*~
+.directory
+
+# Logs & local environment
+*.log
+.env
+.env.local
