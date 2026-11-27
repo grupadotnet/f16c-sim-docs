@@ -8,8 +8,10 @@ Hardware, interface, and wiring documentation repository for the **F-16C Block 5
 
 ```text
 .
-├── F-16C Block 50-52 Kokpit.md               # Master module index (PL) + overview & per-zone wireable Mermaid diagrams
-├── F-16C Block 50-52 Cockpit.md              # Master module index (EN) + overview & per-zone wireable Mermaid diagrams
+├── F-16C Block 50-52 Kokpit.md                        # Master module index (PL) + overview & per-zone wireable Mermaid diagrams
+├── F-16C Block 50-52 Cockpit.md                       # Master module index (EN) + overview & per-zone wireable Mermaid diagrams
+├── F-16C Block 50-52 Kamienie Milowe Okablowania.md   # Prioritized wiring-check milestones & tasks (PL, M0–M6)
+├── F-16C Block 50-52 Wiring Milestones.md             # Prioritized wiring-check milestones & tasks (EN, M0–M6)
 ├── Excalidraw/
 │   ├── F-16C Block 50-52 Cockpit.excalidraw.md   # Interactive cockpit overview (Ctrl+Click any module to drill down)
 │   └── Modules/                                  # 43 per-module Excalidraw drawings with individual wireable interfaces

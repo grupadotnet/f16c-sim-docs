@@ -8,8 +8,10 @@ Repozytorium dokumentacji sprzętowej, interfejsów oraz okablowania dla symulat
 
 ```text
 .
-├── F-16C Block 50-52 Kokpit.md               # Główny spis modułów (PL) + diagramy Mermaid (przegląd i strefy)
-├── F-16C Block 50-52 Cockpit.md              # Główny spis modułów (EN) + diagramy Mermaid
+├── F-16C Block 50-52 Kokpit.md                        # Główny spis modułów (PL) + diagramy Mermaid (przegląd i strefy)
+├── F-16C Block 50-52 Cockpit.md                       # Główny spis modułów (EN) + diagramy Mermaid
+├── F-16C Block 50-52 Kamienie Milowe Okablowania.md   # Kamienie milowe i zadania sprawdzenia okablowania (PL, M0–M6)
+├── F-16C Block 50-52 Wiring Milestones.md             # Kamienie milowe i zadania sprawdzenia okablowania (EN, M0–M6)
 ├── Excalidraw/
 │   ├── F-16C Block 50-52 Cockpit.excalidraw.md   # Interaktywny przegląd kokpitu (Ctrl+Click otwiera dany moduł)
 │   └── Modules/                                  # 43 osobne schematy modułów z indywidualnymi blokami interfejsów

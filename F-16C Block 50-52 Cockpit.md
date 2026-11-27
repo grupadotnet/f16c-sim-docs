@@ -1,4 +1,5 @@
 > 🌐 **Language / Język:** **English** | [[F-16C Block 50-52 Kokpit|Polski]]
+> ✅ **Wiring Bring-Up Plan:** [[F-16C Block 50-52 Wiring Milestones|Wiring Check Milestones & Tasks (M0–M6)]]
 
 # F-16C Block 50/52 Simulator (AF 03-0056) — Hardware & Interfaces
 

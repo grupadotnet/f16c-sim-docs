@@ -1,4 +1,5 @@
 > 🌐 **Język / Language:** [[F-16C Block 50-52 Cockpit|English]] | **Polski**
+> ✅ **Plan sprawdzania okablowania:** [[F-16C Block 50-52 Kamienie Milowe Okablowania|Kamienie Milowe i Zadania (M0–M6)]]
 
 # Symulator F-16C Block 50/52 (AF 03-0056) — Moduły i Interfejsy
 
