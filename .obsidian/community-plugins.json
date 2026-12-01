@@ -1,5 +1,6 @@
 [
   "obsidian-excalidraw-plugin",
   "excalidraw-extras",
-  "obsidian-git"
+  "obsidian-git",
+  "dataview"
 ]

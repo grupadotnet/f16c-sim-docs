@@ -10,6 +10,12 @@ Prioritized wiring inspection, continuity verification, and I/O mapping mileston
 >
 > **Fastest path to first flight:** Complete **M0 + M1** for hot-start flight, then **M2** for full cold-start & navigation, and **M3** for combat. **M5** and **M6** can wait indefinitely.
 
+## Completion Progress
+
+```dataviewjs
+await dv.view("scripts/milestone-progress", { mode: "dashboard", lang: "en" });
+```
+
 ## Milestone Roadmap
 
 ```mermaid
@@ -29,6 +35,9 @@ flowchart LR
 ---
 
 ## Milestone 0 (M0) — Power, PC & Core Infrastructure
+```dataviewjs
+await dv.view("scripts/milestone-progress", { mode: "milestone", id: "M0", lang: "en" });
+```
 **Goal:** Safe mains/DC power distribution, working sim PC, all displays detected, and a complete inventory of USB/Ethernet I/O controllers before touching cockpit panels.
 
 **Exit Criteria (Definition of Done):**
@@ -58,6 +67,9 @@ flowchart LR
 ---
 
 ## Milestone 1 (M1) — Minimum Viable Flight *(Hot-Start Takeoff, Fly, Land)*
+```dataviewjs
+await dv.view("scripts/milestone-progress", { mode: "milestone", id: "M1", lang: "en" });
+```
 **Goal:** Everything strictly required to take off, fly, and land a hot-started F-16C in DCS World or Falcon BMS.
 
 **Exit Criteria (Definition of Done):**
@@ -102,6 +114,9 @@ flowchart LR
 ---
 
 ## Milestone 2 (M2) — Cold-Start, Avionics, Navigation & Autopilot
+```dataviewjs
+await dv.view("scripts/milestone-progress", { mode: "milestone", id: "M2", lang: "en" });
+```
 **Goal:** Full cold-and-dark ramp start, INS alignment, ICP/DED control, both MFDs operational, autopilot, and working engine/fuel/fault telemetry.
 
 **Exit Criteria (Definition of Done):**
@@ -151,6 +166,9 @@ flowchart LR
 ---
 
 ## Milestone 3 (M3) — Combat, Sensors & Tactical HOTAS
+```dataviewjs
+await dv.view("scripts/milestone-progress", { mode: "milestone", id: "M3", lang: "en" });
+```
 **Goal:** Full air-to-air and air-to-ground combat capability (radar, targeting pods, weapons employment, RWR/threat warning, HMCS).
 
 **Exit Criteria (Definition of Done):**
@@ -184,6 +202,9 @@ flowchart LR
 ---
 
 ## Milestone 4 (M4) — Polish, Lighting, Secondary Controls & Sim Convenience
+```dataviewjs
+await dv.view("scripts/milestone-progress", { mode: "milestone", id: "M4", lang: "en" });
+```
 **Goal:** Complete physical cockpit ergonomics, panel backlighting/dimming, audio volumes, HUD preferences, and custom simulator shortcut panels.
 
 **Exit Criteria (Definition of Done):**
@@ -222,6 +243,9 @@ flowchart LR
 ---
 
 ## Milestone 5 (M5) — Backups, Emergencies & Preflight Tests *(Low Priority)*
+```dataviewjs
+await dv.view("scripts/milestone-progress", { mode: "milestone", id: "M5", lang: "en" });
+```
 **Goal:** Wire remaining real-world backup panels, manual overrides, and pre-flight self-test switches for full checklist realism.
 
 ### Wiring Check Tasks

@@ -4,6 +4,29 @@
 
 Repozytorium dokumentacji sprzętowej, interfejsów oraz okablowania dla symulatora lotu **F-16C Block 50/52 (`AF 03-0056`)**, prowadzone jako vault [Obsidian](https://obsidian.md/) z wykorzystaniem **Markdown**, **Excalidraw** oraz **Mermaid**.
 
+## Postęp prac (Okablowanie M0–M5)
+
+<!-- PROGRESS:START -->
+**Postęp ogólny (M0–M5):** `░░░░░░░░░░░░░░░░░░░░` **0%** (0 / 112 zadań)
+
+| Etap gotowości | Postęp | Ukończono |
+|---|---|---:|
+| **Pierwszy lot (M0–M1)** | `░░░░░░░░░░░░` 0% | 0 / 35 |
+| **Cold-Start i nawigacja (M0–M2)** | `░░░░░░░░░░░░` 0% | 0 / 62 |
+| **Gotowość bojowa (M0–M3)** | `░░░░░░░░░░░░` 0% | 0 / 78 |
+
+| Kamień milowy | Postęp | Zadania |
+|---|---|---:|
+| [**M0** — Zasilanie, PC i infrastruktura](F-16C%20Block%2050-52%20Kamienie%20Milowe%20Okablowania.md#kamień-milowy-0-m0--zasilanie-pc-i-infrastruktura-bazowa) | `░░░░░░░░░░░░░░░░` 0% | 0 / 12 |
+| [**M1** — Minimum do lotu](F-16C%20Block%2050-52%20Kamienie%20Milowe%20Okablowania.md#kamień-milowy-1-m1--minimum-do-lotu-start-z-uruchomionym-silnikiem-lot-lądowanie) | `░░░░░░░░░░░░░░░░` 0% | 0 / 23 |
+| [**M2** — Cold-Start, awionika i nawigacja](F-16C%20Block%2050-52%20Kamienie%20Milowe%20Okablowania.md#kamień-milowy-2-m2--rozruch-z-zimnego-kokpitu-cold-start-awionika-nawigacja-i-autopilot) | `░░░░░░░░░░░░░░░░` 0% | 0 / 27 |
+| [**M3** — Walka, sensory i HOTAS](F-16C%20Block%2050-52%20Kamienie%20Milowe%20Okablowania.md#kamień-milowy-3-m3--walka-sensory-i-bojowy-hotas) | `░░░░░░░░░░░░░░░░` 0% | 0 / 16 |
+| [**M4** — Wykończenie, oświetlenie i sim](F-16C%20Block%2050-52%20Kamienie%20Milowe%20Okablowania.md#kamień-milowy-4-m4--wykończenie-oświetlenie-funkcje-poboczne-i-wygoda-symulatora) | `░░░░░░░░░░░░░░░░` 0% | 0 / 21 |
+| [**M5** — Systemy zapasowe i testy](F-16C%20Block%2050-52%20Kamienie%20Milowe%20Okablowania.md#kamień-milowy-5-m5--systemy-zapasowe-awaryjne-i-testy-przedlotowe-niski-priorytet) | `░░░░░░░░░░░░░░░░` 0% | 0 / 13 |
+
+<sub>Zlicza pojedyncze zadania sprawdzenia okablowania w M0–M5 (M6 Poza zakresem jest wyłączony). W Obsidianie paski aktualizują się na żywo przez wtyczkę Dataview; w README odświeżysz je poleceniem `python3 scripts/update_progress.py`.</sub>
+<!-- PROGRESS:END -->
+
 ## Struktura repozytorium
 
 ```text
@@ -16,6 +39,9 @@ Repozytorium dokumentacji sprzętowej, interfejsów oraz okablowania dla symulat
 │   ├── F-16C Block 50-52 Cockpit.excalidraw.md   # Interaktywny przegląd kokpitu (Ctrl+Click otwiera dany moduł)
 │   └── Modules/                                  # 43 osobne schematy modułów z indywidualnymi blokami interfejsów
 ├── photos/                                   # Zdjęcia referencyjne fizycznego kokpitu, paneli, okablowania i checklist
+├── scripts/
+│   ├── milestone-progress/                   # Paski postępu na żywo w Obsidianie (DataviewJS + CSS)
+│   └── update_progress.py                    # Skrypt synchronizacji pasków postępu w README i checkboxów PL/EN
 ├── .gitignore                                # Ignoruje lokalne wtyczki/motywy/workspace Obsidiana oraz pliki tymczasowe
 ├── README.md                                 # Dokumentacja projektu (Polski — domyślna)
 └── README.en.md                              # Dokumentacja projektu (English)
@@ -32,6 +58,7 @@ Repozytorium dokumentacji sprzętowej, interfejsów oraz okablowania dla symulat
 3. Zainstaluj następujące wtyczki:
    - **Excalidraw** (`obsidian-excalidraw-plugin`)
    - **Excalidraw Extras** (`excalidraw-extras`)
+   - **Dataview** (`dataview`) — włącz **Enable JavaScript Queries** (`Ustawienia → Dataview → Enable JavaScript Queries`), aby wyświetlać paski postępu na żywo w dokumentach kamieni milowych
    - **Git** (`obsidian-git`) *(opcjonalnie — do synchronizacji bezpośrednio z Obsidiana)*
 
 > Katalog `.obsidian/plugins/`, motywy oraz stan otwartych kart (`.obsidian/workspace.json`) są ignorowane w `.gitignore`, aby historia Git była czysta i nie powodowała konfliktów podczas pracy zespołowej.

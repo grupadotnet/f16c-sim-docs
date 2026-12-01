@@ -4,6 +4,29 @@
 
 Hardware, interface, and wiring documentation repository for the **F-16C Block 50/52 Flight Simulator (`AF 03-0056`)**, maintained as an [Obsidian](https://obsidian.md/) vault using **Markdown**, **Excalidraw**, and **Mermaid**.
 
+## Completion Progress (Wiring M0–M5)
+
+<!-- PROGRESS:START -->
+**Overall Progress (M0–M5):** `░░░░░░░░░░░░░░░░░░░░` **0%** (0 / 112 tasks)
+
+| Readiness Gate | Progress | Completed |
+|---|---|---:|
+| **First Flight (M0–M1)** | `░░░░░░░░░░░░` 0% | 0 / 35 |
+| **Cold Start & Nav (M0–M2)** | `░░░░░░░░░░░░` 0% | 0 / 62 |
+| **Combat Ready (M0–M3)** | `░░░░░░░░░░░░` 0% | 0 / 78 |
+
+| Milestone | Progress | Tasks |
+|---|---|---:|
+| [**M0** — Power, PC & Infrastructure](F-16C%20Block%2050-52%20Wiring%20Milestones.md#milestone-0-m0--power-pc--core-infrastructure) | `░░░░░░░░░░░░░░░░` 0% | 0 / 12 |
+| [**M1** — Minimum Viable Flight](F-16C%20Block%2050-52%20Wiring%20Milestones.md#milestone-1-m1--minimum-viable-flight-hot-start-takeoff-fly-land) | `░░░░░░░░░░░░░░░░` 0% | 0 / 23 |
+| [**M2** — Cold-Start, Avionics & Nav](F-16C%20Block%2050-52%20Wiring%20Milestones.md#milestone-2-m2--cold-start-avionics-navigation--autopilot) | `░░░░░░░░░░░░░░░░` 0% | 0 / 27 |
+| [**M3** — Combat, Sensors & HOTAS](F-16C%20Block%2050-52%20Wiring%20Milestones.md#milestone-3-m3--combat-sensors--tactical-hotas) | `░░░░░░░░░░░░░░░░` 0% | 0 / 16 |
+| [**M4** — Polish, Lighting & Sim Ops](F-16C%20Block%2050-52%20Wiring%20Milestones.md#milestone-4-m4--polish-lighting-secondary-controls--sim-convenience) | `░░░░░░░░░░░░░░░░` 0% | 0 / 21 |
+| [**M5** — Backups & Preflight Tests](F-16C%20Block%2050-52%20Wiring%20Milestones.md#milestone-5-m5--backups-emergencies--preflight-tests-low-priority) | `░░░░░░░░░░░░░░░░` 0% | 0 / 13 |
+
+<sub>Counts leaf wiring check tasks across M0–M5 (M6 Out of Scope is excluded). In Obsidian, bars update live via Dataview; refresh these README tables with `python3 scripts/update_progress.py`.</sub>
+<!-- PROGRESS:END -->
+
 ## Repository Structure
 
 ```text
@@ -16,6 +39,9 @@ Hardware, interface, and wiring documentation repository for the **F-16C Block 5
 │   ├── F-16C Block 50-52 Cockpit.excalidraw.md   # Interactive cockpit overview (Ctrl+Click any module to drill down)
 │   └── Modules/                                  # 43 per-module Excalidraw drawings with individual wireable interfaces
 ├── photos/                                   # Reference photos of the physical cockpit, panels, wiring, and checklists
+├── scripts/
+│   ├── milestone-progress/                   # Live Obsidian milestone progress bars (DataviewJS + CSS)
+│   └── update_progress.py                    # Sync script for README progress tables & PL/EN checkboxes
 ├── .gitignore                                # Ignores local Obsidian workspace/plugins/themes and OS/editor clutter
 ├── README.md                                 # Project documentation (Polish — default)
 └── README.en.md                              # Project documentation (English)
@@ -32,6 +58,7 @@ Hardware, interface, and wiring documentation repository for the **F-16C Block 5
 3. Install the following plugins from the Community Plugins browser:
    - **Excalidraw** (`obsidian-excalidraw-plugin`)
    - **Excalidraw Extras** (`excalidraw-extras`)
+   - **Dataview** (`dataview`) — turn on **Enable JavaScript Queries** (`Settings → Dataview → Enable JavaScript Queries`) for live progress bars in the milestone docs
    - **Git** (`obsidian-git`) *(optional, for syncing commits directly from Obsidian)*
 
 > Local plugin binaries (`.obsidian/plugins/`), themes, and UI state (`.obsidian/workspace.json`) are ignored via `.gitignore` to keep git history clean and avoid merge conflicts.

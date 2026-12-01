@@ -10,6 +10,12 @@ Uporządkowana priorytetowo lista kamieni milowych do weryfikacji okablowania, c
 >
 > **Najszybsza droga do pierwszego lotu:** Zakończ **M0 + M1** (lot z uruchomionym silnikiem / hot-start), potem **M2** (pełny rozruch z zimnego kokpitu i nawigacja), a następnie **M3** (walka i uzbrojenie). **M5** i **M6** mogą poczekać na sam koniec.
 
+## Postęp prac
+
+```dataviewjs
+await dv.view("scripts/milestone-progress", { mode: "dashboard", lang: "pl" });
+```
+
 ## Mapa kamieni milowych
 
 ```mermaid
@@ -29,6 +35,9 @@ flowchart LR
 ---
 
 ## Kamień milowy 0 (M0) — Zasilanie, PC i infrastruktura bazowa
+```dataviewjs
+await dv.view("scripts/milestone-progress", { mode: "milestone", id: "M0", lang: "pl" });
+```
 **Cel:** Bezpieczne zasilanie 230V AC / DC, uruchomiony komputer symulatora, wykryte wszystkie ekrany oraz pełna inwentaryzacja kontrolerów USB/Ethernet przed dotykaniem paneli kokpitu.
 
 **Kryteria ukończenia (Definition of Done):**
@@ -58,6 +67,9 @@ flowchart LR
 ---
 
 ## Kamień milowy 1 (M1) — Minimum do lotu *(Start z uruchomionym silnikiem, lot, lądowanie)*
+```dataviewjs
+await dv.view("scripts/milestone-progress", { mode: "milestone", id: "M1", lang: "pl" });
+```
 **Cel:** Absolutne minimum wymagane do kołowania, startu, lotu i lądowania F-16C w DCS World lub Falcon BMS.
 
 **Kryteria ukończenia (Definition of Done):**
@@ -102,6 +114,9 @@ flowchart LR
 ---
 
 ## Kamień milowy 2 (M2) — Rozruch z zimnego kokpitu (Cold-Start), Awionika, Nawigacja i Autopilot
+```dataviewjs
+await dv.view("scripts/milestone-progress", { mode: "milestone", id: "M2", lang: "pl" });
+```
 **Cel:** Pełny rozruch z zimnego kokpitu, zgrywanie INS, obsługa ICP/DED, oba MFD, autopilot oraz działająca telemetria silnika, paliwa i tablicy ostrzegawczej.
 
 **Kryteria ukończenia (Definition of Done):**
@@ -151,6 +166,9 @@ flowchart LR
 ---
 
 ## Kamień milowy 3 (M3) — Walka, Sensory i Bojowy HOTAS
+```dataviewjs
+await dv.view("scripts/milestone-progress", { mode: "milestone", id: "M3", lang: "pl" });
+```
 **Cel:** Pełna zdolność bojowa powietrze–powietrze i powietrze–ziemia (radar, zasobniki celownicze, uzbrojenie, RWR/ostrzeganie, HMCS).
 
 **Kryteria ukończenia (Definition of Done):**
@@ -184,6 +202,9 @@ flowchart LR
 ---
 
 ## Kamień milowy 4 (M4) — Wykończenie, Oświetlenie, Funkcje Poboczne i Wygoda Symulatora
+```dataviewjs
+await dv.view("scripts/milestone-progress", { mode: "milestone", id: "M4", lang: "pl" });
+```
 **Cel:** Podświetlenie i ściemnianie paneli, regulacja głośności audio, konfiguracja HUD oraz niestandardowe panele skrótów symulatora.
 
 **Kryteria ukończenia (Definition of Done):**
@@ -222,6 +243,9 @@ flowchart LR
 ---
 
 ## Kamień milowy 5 (M5) — Systemy Zapasowe, Awaryjne i Testy Przedlotowe *(Niski priorytet)*
+```dataviewjs
+await dv.view("scripts/milestone-progress", { mode: "milestone", id: "M5", lang: "pl" });
+```
 **Cel:** Okablowanie pozostałych realnych paneli zapasowych, przełączników awaryjnych i testów przedlotowych dla pełnego realizmu checklist.
 
 ### Zadania sprawdzenia okablowania
